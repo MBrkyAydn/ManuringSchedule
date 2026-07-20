@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\brkya\\Desktop\\TarimProje - Kopya\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C331CB9B-E376-4471-98FB-4D646EBD3F6D}|TarimProje\\TarimProje.csproj|c:\\users\\brkya\\desktop\\tarimproje - kopya\\tarimproje\\sonuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C331CB9B-E376-4471-98FB-4D646EBD3F6D}|TarimProje\\TarimProje.csproj|solutionrelative:tarimproje\\sonuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "sonuc.cs",
+              "DocumentMoniker": "C:\\Users\\brkya\\Desktop\\TarimProje - Kopya\\TarimProje\\sonuc.cs",
+              "RelativeDocumentMoniker": "TarimProje\\sonuc.cs",
+              "ToolTip": "C:\\Users\\brkya\\Desktop\\TarimProje - Kopya\\TarimProje\\sonuc.cs",
+              "RelativeToolTip": "TarimProje\\sonuc.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswFkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-19T15:15:13.264Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\bin\Debug\TarimProje.exe.config
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.csprojResolveAssemblyReference.cache
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Form1.resources
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Properties.Resources.resources
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.GenerateResource.Cache
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\bin\Debug\TarimProje.exe
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\bin\Debug\TarimProje.pdb
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.exe
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.pdb
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\bin\Debug\TarimProje.exe.config
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.exe
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.pdb
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\bin\Debug\TarimProje.exe
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\bin\Debug\TarimProje.pdb
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.csprojResolveAssemblyReference.cache
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Form1.resources
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Form2.resources
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Form3.resources
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Properties.Resources.resources
+C:\Users\brkya\Desktop\1111111\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.GenerateResource.Cache
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Form2.resources
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Form4.resources
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.ResolveComReference.cache
+C:\Users\brkya\Desktop\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.sonuc.resources
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\bin\Debug\TarimProje.exe.config
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\bin\Debug\TarimProje.exe
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\bin\Debug\TarimProje.pdb
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.AssemblyReference.cache
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.ResolveComReference.cache
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Form1.resources
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Form2.resources
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Form4.resources
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.Properties.Resources.resources
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.sonuc.resources
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.GenerateResource.cache
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.CoreCompileInputs.cache
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.exe
+C:\Users\brkya\Desktop\PROTOTİPLER\PROJE\TarimProje\TarimProje\obj\Debug\TarimProje.pdb
+C:\Users\brkya\Desktop\TarimProje\TarimProje\bin\Debug\TarimProje.exe.config
+C:\Users\brkya\Desktop\TarimProje\TarimProje\bin\Debug\TarimProje.exe
+C:\Users\brkya\Desktop\TarimProje\TarimProje\bin\Debug\TarimProje.pdb
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.AssemblyReference.cache
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.ResolveComReference.cache
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.Form1.resources
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.Form2.resources
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.Properties.Resources.resources
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.sonuc.resources
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.GenerateResource.cache
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.CoreCompileInputs.cache
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.exe
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.pdb
+D:\TarimProje\TarimProje\bin\Debug\TarimProje.exe.config
+D:\TarimProje\TarimProje\bin\Debug\TarimProje.exe
+D:\TarimProje\TarimProje\bin\Debug\TarimProje.pdb
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.AssemblyReference.cache
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.ResolveComReference.cache
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.Form1.resources
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.Form2.resources
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.Form4.resources
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.Properties.Resources.resources
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.sonuc.resources
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.GenerateResource.cache
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.CoreCompileInputs.cache
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.exe
+D:\TarimProje\TarimProje\obj\Debug\TarimProje.pdb
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.SuggestedBindingRedirects.cache
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.ResolveComReference.cache
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.exe
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.pdb
+C:\Users\hp\Desktop\TarimProje\TarimProje\bin\Debug\TarimProje.exe.config
+C:\Users\hp\Desktop\TarimProje\TarimProje\bin\Debug\TarimProje.exe
+C:\Users\hp\Desktop\TarimProje\TarimProje\bin\Debug\TarimProje.pdb
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.Form1.resources
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.Form2.resources
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.Form_kayit.resources
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.Properties.Resources.resources
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.sonuc.resources
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.csproj.CoreCompileInputs.cache
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.Form_kayit.resources
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.AdminPanelForm.resources
+C:\Users\brkya\Desktop\TarimProje\TarimProje\obj\Debug\TarimProje.YeniKullaniciForm.resources
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\bin\Debug\TarimProje.exe.config
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\bin\Debug\TarimProje.exe
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\bin\Debug\TarimProje.pdb
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.csproj.AssemblyReference.cache
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.csproj.ResolveComReference.cache
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.AdminPanelForm.resources
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.Form1.resources
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.Form2.resources
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.Form_kayit.resources
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.Properties.Resources.resources
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.sonuc.resources
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.YeniKullaniciForm.resources
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.csproj.GenerateResource.cache
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.csproj.CoreCompileInputs.cache
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.exe
+C:\Users\brkya\Desktop\TarimProje - Kopya\TarimProje\obj\Debug\TarimProje.pdb
